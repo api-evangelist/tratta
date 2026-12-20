@@ -89,6 +89,12 @@ Everything profiled for Tratta is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tratta Webhooks](https://apis.io/asyncapis/tratta/tratta-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -181,23 +187,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.tratta.io/)
 - [Documentation](https://docs.tratta.io/)
+- [Pricing](https://www.tratta.io/pricing)
 - [Blog](https://www.tratta.io/blog/rss.xml)
+- [Terms of service](https://tratta.io/legal/terms)
+- [Privacy policy](https://tratta.io/legal/privacy)
 - [GitHub](https://github.com/tratta)
+- [Status](https://status.tratta.io/)
 
 ## API Evangelist rating
 
-**Kin Score 35.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 63.0 |
+| Contract quality | 68.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 25.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -207,7 +217,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -220,8 +230,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.8** — Payments
+**Regulatory alignment 13.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tratta/](https://apis.io/providers/tratta/).
 
